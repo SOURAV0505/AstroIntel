@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cloud backup: exclude birth DB (PII).
+  Device transfer: allow charts when user migrates phones (local, user-initiated).
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="astrointel.db" />
+        <exclude domain="database" path="astrointel_secure.db" />
+        <exclude domain="sharedpref" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="astrointel_secure.db" />
+    </device-transfer>
+</data-extraction-rules>

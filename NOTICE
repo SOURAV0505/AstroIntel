@@ -1,0 +1,18 @@
+AstroIntel
+Copyright (c) AstroIntel contributors
+
+This product may include software developed by third parties:
+
+=== Swiss Ephemeris ===
+Swiss Ephemeris © Astrodienst AG, Switzerland.
+Java port by Thomas Mack.
+License: AGPL or commercial license from Astrodienst.
+https://www.astro.com/swisseph/
+
+=== SQLCipher ===
+SQLCipher is Copyright (c) Zetetic LLC.
+https://www.zetetic.net/sqlcipher/
+
+=== AndroidX / Jetpack / Kotlin ===
+Copyright Google LLC / JetBrains / respective authors.
+Licensed under Apache License 2.0.

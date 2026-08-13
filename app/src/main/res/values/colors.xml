@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="void_black">#05030A</color>
+    <color name="electric_magenta">#C026FF</color>
+    <color name="radioactive_cyan">#22D3EE</color>
+    <color name="solar_orange">#FF7A18</color>
+    <color name="deep_violet">#4C1D95</color>
+    <color name="phosphor_lime">#A3E635</color>
+    <color name="liquid_gold">#F5D76E</color>
+    <color name="ic_launcher_background">#0A0618</color>
+    <color name="ic_launcher_ring">#C9A227</color>
+    <color name="ic_launcher_star">#F5D76E</color>
+    <color name="ic_launcher_glow">#22D3EE</color>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft outer disc -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M54,20a34,34 0 1,1 0,68a34,34 0 1,1 0,-68z"
+        android:fillAlpha="0.12" />
+    <!-- Gold ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A227"
+        android:strokeWidth="2.2"
+        android:pathData="M54,26a28,28 0 1,1 0,56a28,28 0 1,1 0,-56z" />
+    <!-- Inner cyan ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.7"
+        android:pathData="M54,32a22,22 0 1,1 0,44a22,22 0 1,1 0,-44z" />
+    <!-- Star / lagna mark -->
+    <path
+        android:fillColor="#F5D76E"
+        android:pathData="M54,36 L57.2,47.2 L69,48 L59.8,55.2 L63,67 L54,60.5 L45,67 L48.2,55.2 L39,48 L50.8,47.2 Z" />
+    <!-- Center point -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M54,52m-3.5,0a3.5,3.5 0 1,1 7,0a3.5,3.5 0 1,1 -7,0" />
+</vector>
